@@ -1,0 +1,670 @@
+{
+  "materi": {
+    "materi01": {
+      "judul": "Pengenalan Pengetahuan Umum",
+      "deskripsi": "Informasi dasar penting untuk kehidupan sehari-hari",
+      "isi": "Pengetahuan umum adalah informasi dasar yang penting di kehidupan sehari-hari.\n\nMateri ini akan membahas beberapa kategori pengetahuan umum seperti geografi, sejarah, dan logika.\n\n1. Geografi\nIndonesia adalah negara kepulauan. Ibu kota Indonesia adalah Jakarta. Pulau terbesar di Indonesia adalah Kalimantan, diikuti Sumatra, Papua, dan Jawa.\n\n2. Sejarah\nIndonesia memproklamasikan kemerdekaannya pada 17 Agustus 1945.\n\n3. Simbol Negara\nBendera Indonesia berwarna Merah Putih. Lambang negara Indonesia adalah Garuda Pancasila.\n\n4. Logika\nLogika adalah kemampuan berpikir runtut untuk menarik kesimpulan dari fakta yang ada.",
+      "order": 1
+    },
+    "materi02": {
+      "judul": "Tips Belajar Efektif",
+      "deskripsi": "Metode belajar yang terbukti efektif",
+      "isi": "Ada beberapa metode belajar yang terbukti efektif seperti teknik Pomodoro, active recall, dan spaced repetition.\n\n1. Teknik Pomodoro\nBelajar fokus selama 25 menit, lalu istirahat 5 menit. Setelah empat putaran, ambil istirahat lebih panjang.\n\n2. Active Recall\nUji ingatanmu sendiri tanpa melihat catatan, misalnya dengan menjawab soal atau menjelaskan ulang materi dengan kata-katamu sendiri.\n\n3. Spaced Repetition\nUlangi materi dengan jeda waktu yang makin panjang (misalnya 1 hari, 3 hari, 1 minggu) agar lebih awet di ingatan.\n\nTambahan: buat jadwal belajar yang tetap dan tidur cukup agar otak dapat menyimpan informasi dengan baik.",
+      "order": 2
+    },
+    "materi03": {
+      "judul": "Matematika Dasar",
+      "deskripsi": "Operasi hitung dasar dan akar kuadrat",
+      "isi": "Matematika dasar dimulai dari empat operasi hitung.\n\n1. Penjumlahan (+)\nContoh: 5 + 3 = 8\n\n2. Pengurangan (-)\nContoh: 12 - 4 = 8\n\n3. Perkalian (×)\nContoh: 3 × 3 = 9\n\n4. Pembagian (÷)\nContoh: 20 ÷ 5 = 4\n\n5. Akar kuadrat (√)\nAkar kuadrat adalah kebalikan dari kuadrat. Contoh: √25 = 5, karena 5 × 5 = 25.",
+      "order": 3
+    },
+    "materi04": {
+      "judul": "Bahasa Inggris Dasar",
+      "deskripsi": "Kosakata dan sapaan sehari-hari",
+      "isi": "Mulailah dengan kosakata dan sapaan yang paling sering dipakai.\n\nSapaan\n- Hello: halo (salam/sapaan)\n- Good morning: selamat pagi\n- Goodbye: selamat tinggal (perpisahan)\n- Thank you: terima kasih\n\nKeluarga dan Teman\n- Mother: ibu\n- Father: ayah\n- Friend: teman\n\nLain-lain\n- Food: makanan\n- Red: merah\n- I am: saya adalah",
+      "order": 4
+    },
+    "materi05": {
+      "judul": "Fisika Dasar",
+      "deskripsi": "Besaran, gerak, hukum Newton, energi, dan listrik dasar",
+      "isi": "Fisika mempelajari gejala alam, seperti gerak, gaya, energi, dan listrik.\n\n1. Besaran dan Satuan\nBesaran pokok beserta satuan SI-nya: panjang (meter), massa (kilogram), waktu (sekon), suhu (kelvin), kuat arus listrik (ampere), jumlah zat (mol), dan intensitas cahaya (kandela).\n\n2. Gerak\nKecepatan = jarak ÷ waktu (v = s/t). Contoh: jarak 120 km ditempuh dalam 2 jam, maka kecepatannya 60 km/jam. Percepatan adalah perubahan kecepatan tiap satuan waktu.\n\n3. Hukum Newton\n- Hukum I: benda diam akan tetap diam, dan benda yang bergerak lurus beraturan akan tetap bergerak, kecuali ada gaya yang bekerja (kelembaman).\n- Hukum II: F = m × a. Contoh: massa 2 kg dengan percepatan 3 m/s² menghasilkan gaya 6 N.\n- Hukum III: jika benda A memberi gaya pada benda B, maka B memberi gaya yang sama besar dan berlawanan arah pada A (aksi-reaksi).\n\n4. Usaha dan Energi\n- Usaha: W = F × s (satuan joule).\n- Energi kinetik adalah energi yang dimiliki benda karena geraknya: Ek = ½ × m × v².\n- Energi potensial adalah energi karena posisi benda: Ep = m × g × h.\n- Energi tidak dapat diciptakan atau dimusnahkan, hanya berubah bentuk (kekekalan energi).\n\n5. Listrik Dasar\nHukum Ohm: V = I × R, dengan V tegangan (volt), I kuat arus (ampere), dan R hambatan (ohm).",
+      "order": 5
+    },
+    "materi06": {
+      "judul": "Kimia Dasar",
+      "deskripsi": "Wujud zat, atom, unsur, senyawa, dan asam basa",
+      "isi": "Kimia mempelajari materi, susunannya, sifatnya, serta perubahannya.\n\n1. Wujud Zat dan Perubahannya\nWujud zat ada tiga: padat, cair, dan gas. Perubahan wujudnya:\n- Mencair: padat menjadi cair\n- Membeku: cair menjadi padat\n- Menguap: cair menjadi gas\n- Mengembun: gas menjadi cair\n- Menyublim: padat langsung menjadi gas\n- Mengkristal: gas langsung menjadi padat\n\n2. Atom\nAtom terdiri atas proton (bermuatan positif) dan neutron (tidak bermuatan) di dalam inti, serta elektron (bermuatan negatif) yang mengelilingi inti. Nomor atom sama dengan jumlah proton.\n\n3. Unsur, Senyawa, dan Campuran\n- Unsur: zat murni yang tidak dapat diuraikan lagi. Contoh: hidrogen (H), oksigen (O), karbon (C), natrium (Na), besi (Fe), emas (Au).\n- Senyawa: gabungan beberapa unsur dengan perbandingan tetap. Contoh: air (H₂O), garam dapur (NaCl), karbon dioksida (CO₂).\n- Campuran: gabungan zat tanpa perbandingan tetap. Contoh: udara dan air gula.\n\n4. Asam, Basa, dan pH\nSkala pH berkisar dari 0 sampai 14. pH kurang dari 7 bersifat asam (contoh: jeruk dan cuka), pH 7 bersifat netral (contoh: air murni), dan pH lebih dari 7 bersifat basa (contoh: sabun).",
+      "order": 6
+    },
+    "materi07": {
+      "judul": "Sejarah Indonesia Dasar",
+      "deskripsi": "Kerajaan, penjajahan, pergerakan nasional, dan kemerdekaan",
+      "isi": "Sejarah membantu kita memahami bagaimana bangsa Indonesia terbentuk.\n\n1. Kerajaan Hindu-Buddha\n- Kutai (Kalimantan Timur): kerajaan Hindu tertua di Indonesia, dikenal dari prasasti Yupa.\n- Sriwijaya (Sumatra): kerajaan maritim besar dan pusat pembelajaran agama Buddha.\n- Majapahit (Jawa Timur): mencapai puncak kejayaan pada masa Raja Hayam Wuruk dan Mahapatih Gajah Mada, yang mengucapkan Sumpah Palapa.\n\n2. Masa Penjajahan\nBangsa Eropa datang ke Nusantara untuk mencari rempah-rempah. Belanda mendirikan VOC pada 1602 dan menjajah Indonesia selama berabad-abad. Jepang menguasai Indonesia dari 1942 hingga 1945.\n\n3. Pergerakan Nasional\n- Budi Utomo berdiri pada 20 Mei 1908 (diperingati sebagai Hari Kebangkitan Nasional).\n- Sumpah Pemuda diikrarkan pada 28 Oktober 1928: satu nusa, satu bangsa, satu bahasa persatuan.\n\n4. Kemerdekaan\nSoekarno membacakan teks Proklamasi pada 17 Agustus 1945 di Jakarta, didampingi Mohammad Hatta. Keesokan harinya, PPKI mengesahkan UUD 1945 serta memilih Soekarno sebagai presiden dan Mohammad Hatta sebagai wakil presiden pertama.\n\n5. Mempertahankan Kemerdekaan\nPertempuran 10 November 1945 di Surabaya diperingati sebagai Hari Pahlawan.",
+      "order": 7
+    },
+    "materi08": {
+      "judul": "PKn Dasar",
+      "deskripsi": "Pancasila, hak dan kewajiban warga negara, serta lembaga negara",
+      "isi": "Pendidikan Pancasila dan Kewarganegaraan (PKn) membentuk warga negara yang memahami nilai bangsa, hak, dan kewajibannya.\n\n1. Pancasila\n- Sila 1: Ketuhanan Yang Maha Esa (lambang: bintang)\n- Sila 2: Kemanusiaan yang adil dan beradab (lambang: rantai)\n- Sila 3: Persatuan Indonesia (lambang: pohon beringin)\n- Sila 4: Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan (lambang: kepala banteng)\n- Sila 5: Keadilan sosial bagi seluruh rakyat Indonesia (lambang: padi dan kapas)\n\n2. Semboyan dan Dasar Negara\nSemboyan negara adalah Bhinneka Tunggal Ika, yang berarti berbeda-beda tetapi tetap satu. Dasar negara adalah Pancasila, konstitusinya adalah UUD 1945, dan bentuk negaranya adalah Negara Kesatuan Republik Indonesia (NKRI).\n\n3. Hak dan Kewajiban Warga Negara\n- Hak: mendapat pendidikan, memperoleh pekerjaan, memeluk agama, dan menyampaikan pendapat.\n- Kewajiban: menaati hukum, membayar pajak, ikut membela negara, dan menghormati hak orang lain.\n\n4. Lembaga Negara\nBeberapa lembaga negara: MPR, DPR (membentuk undang-undang bersama Presiden), DPD, Presiden, Mahkamah Agung, Mahkamah Konstitusi, dan Badan Pemeriksa Keuangan.\n\n5. Pemilu\nPemilu di Indonesia dilaksanakan secara langsung, umum, bebas, rahasia, jujur, dan adil.",
+      "order": 8
+    },
+    "materi09": {
+      "judul": "Bahasa Indonesia Dasar",
+      "deskripsi": "Unsur kalimat, jenis kata, sinonim-antonim, dan ejaan",
+      "isi": "Bahasa Indonesia adalah bahasa persatuan dan bahasa resmi negara kita. Materi ini membahas dasar-dasar kalimat, jenis kata, dan ejaan.\n\n1. Unsur Kalimat\n- Subjek (S): pelaku atau hal yang dibicarakan\n- Predikat (P): perbuatan atau keadaan subjek\n- Objek (O): yang dikenai perbuatan\n- Keterangan (K): tempat, waktu, atau cara\nContoh: Adik (S) membaca (P) buku (O) di perpustakaan (K).\n\n2. Jenis Kata\n- Kata benda (nomina): nama benda atau orang. Contoh: meja, guru.\n- Kata kerja (verba): menyatakan perbuatan. Contoh: berlari, menulis.\n- Kata sifat (adjektiva): menyatakan sifat atau keadaan. Contoh: cantik, tinggi.\n- Kata keterangan (adverbia): menjelaskan kata kerja atau kata sifat. Contoh: sangat, segera.\n\n3. Sinonim dan Antonim\n- Sinonim adalah kata yang maknanya sama atau mirip. Contoh: pandai dan pintar.\n- Antonim adalah kata yang maknanya berlawanan. Contoh: tinggi dan rendah.\n\n4. Ejaan dan Tanda Baca\n- Huruf kapital dipakai pada awal kalimat serta pada nama orang dan nama tempat.\n- Titik (.) mengakhiri kalimat berita.\n- Tanda tanya (?) mengakhiri kalimat tanya.\n- Tanda seru (!) mengakhiri kalimat perintah atau seruan.\n- Koma (,) memisahkan unsur dalam suatu perincian.\n\n5. Paragraf\nParagraf memiliki satu ide pokok yang dituangkan dalam kalimat utama, lalu dikembangkan oleh kalimat-kalimat penjelas.",
+      "order": 9
+    },
+    "materi10": {
+      "judul": "Biologi Dasar",
+      "deskripsi": "Ciri makhluk hidup, sel, fotosintesis, organ, dan ekosistem",
+      "isi": "Biologi mempelajari makhluk hidup dan lingkungannya.\n\n1. Ciri Makhluk Hidup\nMakhluk hidup bernapas, membutuhkan makanan, tumbuh dan berkembang, bergerak, peka terhadap rangsang, berkembang biak, mengeluarkan zat sisa, dan menyesuaikan diri dengan lingkungan.\n\n2. Sel\nSel adalah unit terkecil penyusun makhluk hidup. Bagian pentingnya:\n- Inti sel (nukleus): mengatur seluruh aktivitas sel.\n- Mitokondria: menghasilkan energi.\n- Membran sel: mengatur keluar-masuknya zat.\n- Dinding sel dan kloroplas: ada pada sel tumbuhan. Kloroplas berperan dalam fotosintesis.\n\n3. Fotosintesis\nTumbuhan hijau membuat makanannya sendiri dengan bantuan cahaya matahari. Bahannya adalah karbon dioksida (CO₂) dan air (H₂O). Hasilnya adalah glukosa dan oksigen (O₂). Proses ini terjadi di kloroplas yang mengandung klorofil.\n\n4. Pengelompokan Hewan\nHewan dibagi menjadi vertebrata (bertulang belakang), seperti ikan, amfibi, reptil, burung, dan mamalia, serta invertebrata (tidak bertulang belakang), seperti cacing, serangga, dan ubur-ubur.\n\n5. Organ Tubuh Manusia\n- Jantung memompa darah ke seluruh tubuh.\n- Paru-paru berfungsi untuk bernapas.\n- Lambung dan usus berfungsi untuk mencerna makanan.\n- Otak mengatur sistem saraf.\n\n6. Ekosistem\nDalam ekosistem terdapat produsen (tumbuhan hijau), konsumen (herbivora, karnivora, dan omnivora), serta pengurai atau dekomposer (jamur dan bakteri) yang menguraikan sisa makhluk hidup.",
+      "order": 10
+    }
+  },
+  "quiz": {
+    "quiz_umum": {
+      "title": "Pengetahuan Umum Dasar",
+      "order": 1,
+      "questions": [
+        {
+          "question": "Ibu kota Indonesia?",
+          "options": [
+            "Bandung",
+            "Jakarta",
+            "Surabaya",
+            "Medan"
+          ],
+          "correctIndex": 1,
+          "order": 1
+        },
+        {
+          "question": "Lambang negara Indonesia?",
+          "options": [
+            "Garuda",
+            "Merpati",
+            "Harimau",
+            "Naga"
+          ],
+          "correctIndex": 0,
+          "order": 2
+        },
+        {
+          "question": "Bendera Indonesia berwarna?",
+          "options": [
+            "Merah Putih",
+            "Hijau Putih",
+            "Biru Merah",
+            "Hitam Putih"
+          ],
+          "correctIndex": 0,
+          "order": 3
+        },
+        {
+          "question": "Pulau terbesar Indonesia?",
+          "options": [
+            "Sumatra",
+            "Jawa",
+            "Papua",
+            "Kalimantan"
+          ],
+          "correctIndex": 3,
+          "order": 4
+        },
+        {
+          "question": "Indonesia merdeka tahun?",
+          "options": [
+            "1940",
+            "1945",
+            "1950",
+            "1960"
+          ],
+          "correctIndex": 1,
+          "order": 5
+        }
+      ]
+    },
+    "quiz_mtk": {
+      "title": "Matematika Dasar",
+      "order": 2,
+      "questions": [
+        {
+          "question": "Hasil 5 + 3?",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          "correctIndex": 2,
+          "order": 1
+        },
+        {
+          "question": "Hasil 12 - 4?",
+          "options": [
+            "6",
+            "7",
+            "8",
+            "10"
+          ],
+          "correctIndex": 2,
+          "order": 2
+        },
+        {
+          "question": "Hasil 3 × 3?",
+          "options": [
+            "6",
+            "7",
+            "9",
+            "12"
+          ],
+          "correctIndex": 2,
+          "order": 3
+        },
+        {
+          "question": "Hasil 20 ÷ 5?",
+          "options": [
+            "2",
+            "4",
+            "5",
+            "6"
+          ],
+          "correctIndex": 1,
+          "order": 4
+        },
+        {
+          "question": "Akar dari 25?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "correctIndex": 2,
+          "order": 5
+        }
+      ]
+    },
+    "quiz_inggris": {
+      "title": "Bahasa Inggris Dasar",
+      "order": 3,
+      "questions": [
+        {
+          "question": "Hello artinya?",
+          "options": [
+            "Selamat tinggal",
+            "Terima kasih",
+            "Salam/sapaan",
+            "Ya"
+          ],
+          "correctIndex": 2,
+          "order": 1
+        },
+        {
+          "question": "Goodbye artinya?",
+          "options": [
+            "Salam",
+            "Perpisahan",
+            "Makanan",
+            "Air"
+          ],
+          "correctIndex": 1,
+          "order": 2
+        },
+        {
+          "question": "Thank you digunakan untuk?",
+          "options": [
+            "Meminta maaf",
+            "Memberi salam",
+            "Mengucapkan terima kasih",
+            "Menyetujui"
+          ],
+          "correctIndex": 2,
+          "order": 3
+        },
+        {
+          "question": "Red adalah warna?",
+          "options": [
+            "Merah",
+            "Biru",
+            "Hijau",
+            "Kuning"
+          ],
+          "correctIndex": 0,
+          "order": 4
+        },
+        {
+          "question": "I am berarti?",
+          "options": [
+            "Saya adalah",
+            "Kamu adalah",
+            "Dia adalah",
+            "Mereka adalah"
+          ],
+          "correctIndex": 0,
+          "order": 5
+        },
+        {
+          "question": "Mother artinya?",
+          "options": [
+            "Ayah",
+            "Ibu",
+            "Teman",
+            "Rumah"
+          ],
+          "correctIndex": 1,
+          "order": 6
+        },
+        {
+          "question": "Father artinya?",
+          "options": [
+            "Ayah",
+            "Ibu",
+            "Teman",
+            "Rumah"
+          ],
+          "correctIndex": 0,
+          "order": 7
+        },
+        {
+          "question": "Good morning digunakan untuk?",
+          "options": [
+            "Menyapa di malam hari",
+            "Menyapa di pagi hari",
+            "Memperkenalkan diri",
+            "Mengucapkan selamat tidur"
+          ],
+          "correctIndex": 1,
+          "order": 8
+        },
+        {
+          "question": "Food artinya?",
+          "options": [
+            "Rumah",
+            "Air",
+            "Makanan",
+            "Teman"
+          ],
+          "correctIndex": 2,
+          "order": 9
+        },
+        {
+          "question": "Friend artinya?",
+          "options": [
+            "Keluarga",
+            "Teman",
+            "Guru",
+            "Rumah"
+          ],
+          "correctIndex": 1,
+          "order": 10
+        }
+      ]
+    },
+    "quiz_indonesia": {
+      "title": "Bahasa Indonesia Dasar",
+      "order": 4,
+      "questions": [
+        {
+          "question": "Unsur kalimat yang menyatakan pelaku atau hal yang dibicarakan disebut?",
+          "options": [
+            "Subjek",
+            "Predikat",
+            "Objek",
+            "Keterangan"
+          ],
+          "correctIndex": 0,
+          "order": 1
+        },
+        {
+          "question": "Pada kalimat \"Ayah membaca koran\", yang menjadi predikat adalah?",
+          "options": [
+            "Ayah",
+            "membaca",
+            "koran",
+            "Ayah membaca"
+          ],
+          "correctIndex": 1,
+          "order": 2
+        },
+        {
+          "question": "Manakah yang termasuk kata kerja?",
+          "options": [
+            "Cantik",
+            "Meja",
+            "Berlari",
+            "Sangat"
+          ],
+          "correctIndex": 2,
+          "order": 3
+        },
+        {
+          "question": "Antonim dari kata \"tinggi\" adalah?",
+          "options": [
+            "Jauh",
+            "Luas",
+            "Rendah",
+            "Panjang"
+          ],
+          "correctIndex": 2,
+          "order": 4
+        },
+        {
+          "question": "Tanda baca yang dipakai di akhir kalimat tanya adalah?",
+          "options": [
+            "Titik (.)",
+            "Koma (,)",
+            "Tanda seru (!)",
+            "Tanda tanya (?)"
+          ],
+          "correctIndex": 3,
+          "order": 5
+        }
+      ]
+    },
+    "quiz_fisika": {
+      "title": "Fisika Dasar",
+      "order": 5,
+      "questions": [
+        {
+          "question": "Satuan SI untuk massa adalah?",
+          "options": [
+            "Gram",
+            "Kilogram",
+            "Newton",
+            "Joule"
+          ],
+          "correctIndex": 1,
+          "order": 1
+        },
+        {
+          "question": "Mobil menempuh 120 km dalam 2 jam. Kecepatan rata-ratanya?",
+          "options": [
+            "40 km/jam",
+            "50 km/jam",
+            "60 km/jam",
+            "240 km/jam"
+          ],
+          "correctIndex": 2,
+          "order": 2
+        },
+        {
+          "question": "Benda bermassa 2 kg dipercepat 3 m/s². Besar gayanya?",
+          "options": [
+            "5 N",
+            "6 N",
+            "1,5 N",
+            "9 N"
+          ],
+          "correctIndex": 1,
+          "order": 3
+        },
+        {
+          "question": "Energi yang dimiliki benda karena geraknya disebut?",
+          "options": [
+            "Energi potensial",
+            "Energi kimia",
+            "Energi kinetik",
+            "Energi panas"
+          ],
+          "correctIndex": 2,
+          "order": 4
+        },
+        {
+          "question": "Rumus hukum Ohm adalah?",
+          "options": [
+            "V = I × R",
+            "V = I ÷ R",
+            "V = R ÷ I",
+            "V = I + R"
+          ],
+          "correctIndex": 0,
+          "order": 5
+        }
+      ]
+    },
+    "quiz_kimia": {
+      "title": "Kimia Dasar",
+      "order": 6,
+      "questions": [
+        {
+          "question": "Rumus kimia air adalah?",
+          "options": [
+            "CO₂",
+            "H₂O",
+            "NaCl",
+            "O₂"
+          ],
+          "correctIndex": 1,
+          "order": 1
+        },
+        {
+          "question": "Partikel dalam atom yang bermuatan positif adalah?",
+          "options": [
+            "Elektron",
+            "Neutron",
+            "Proton",
+            "Molekul"
+          ],
+          "correctIndex": 2,
+          "order": 2
+        },
+        {
+          "question": "Larutan dengan pH 3 bersifat?",
+          "options": [
+            "Asam",
+            "Basa",
+            "Netral",
+            "Garam"
+          ],
+          "correctIndex": 0,
+          "order": 3
+        },
+        {
+          "question": "Simbol unsur emas adalah?",
+          "options": [
+            "Ag",
+            "Au",
+            "Fe",
+            "Gd"
+          ],
+          "correctIndex": 1,
+          "order": 4
+        },
+        {
+          "question": "Perubahan wujud dari padat langsung menjadi gas disebut?",
+          "options": [
+            "Mencair",
+            "Menguap",
+            "Menyublim",
+            "Mengembun"
+          ],
+          "correctIndex": 2,
+          "order": 5
+        }
+      ]
+    },
+    "quiz_biologi": {
+      "title": "Biologi Dasar",
+      "order": 7,
+      "questions": [
+        {
+          "question": "Bagian sel yang mengatur seluruh aktivitas sel adalah?",
+          "options": [
+            "Mitokondria",
+            "Inti sel",
+            "Dinding sel",
+            "Kloroplas"
+          ],
+          "correctIndex": 1,
+          "order": 1
+        },
+        {
+          "question": "Gas yang dihasilkan tumbuhan saat fotosintesis adalah?",
+          "options": [
+            "Karbon dioksida",
+            "Nitrogen",
+            "Oksigen",
+            "Hidrogen"
+          ],
+          "correctIndex": 2,
+          "order": 2
+        },
+        {
+          "question": "Hewan pemakan tumbuhan disebut?",
+          "options": [
+            "Karnivora",
+            "Herbivora",
+            "Omnivora",
+            "Dekomposer"
+          ],
+          "correctIndex": 1,
+          "order": 3
+        },
+        {
+          "question": "Organ yang memompa darah ke seluruh tubuh adalah?",
+          "options": [
+            "Paru-paru",
+            "Hati",
+            "Ginjal",
+            "Jantung"
+          ],
+          "correctIndex": 3,
+          "order": 4
+        },
+        {
+          "question": "Hewan yang memiliki tulang belakang disebut?",
+          "options": [
+            "Vertebrata",
+            "Invertebrata",
+            "Herbivora",
+            "Produsen"
+          ],
+          "correctIndex": 0,
+          "order": 5
+        }
+      ]
+    },
+    "quiz_sejarah": {
+      "title": "Sejarah Indonesia Dasar",
+      "order": 8,
+      "questions": [
+        {
+          "question": "Kerajaan Hindu tertua di Indonesia adalah?",
+          "options": [
+            "Sriwijaya",
+            "Majapahit",
+            "Kutai",
+            "Mataram Kuno"
+          ],
+          "correctIndex": 2,
+          "order": 1
+        },
+        {
+          "question": "Budi Utomo didirikan pada tanggal?",
+          "options": [
+            "20 Mei 1908",
+            "28 Oktober 1928",
+            "17 Agustus 1945",
+            "10 November 1945"
+          ],
+          "correctIndex": 0,
+          "order": 2
+        },
+        {
+          "question": "Sumpah Pemuda diikrarkan pada tahun?",
+          "options": [
+            "1908",
+            "1928",
+            "1945",
+            "1949"
+          ],
+          "correctIndex": 1,
+          "order": 3
+        },
+        {
+          "question": "Siapa yang membacakan teks Proklamasi Kemerdekaan Indonesia?",
+          "options": [
+            "Mohammad Hatta",
+            "Sutan Sjahrir",
+            "Soekarno",
+            "Ki Hajar Dewantara"
+          ],
+          "correctIndex": 2,
+          "order": 4
+        },
+        {
+          "question": "Hari Pahlawan 10 November mengenang pertempuran di kota?",
+          "options": [
+            "Bandung",
+            "Surabaya",
+            "Semarang",
+            "Medan"
+          ],
+          "correctIndex": 1,
+          "order": 5
+        }
+      ]
+    },
+    "quiz_pkn": {
+      "title": "PKn Dasar",
+      "order": 9,
+      "questions": [
+        {
+          "question": "Sila ketiga Pancasila berbunyi?",
+          "options": [
+            "Kemanusiaan yang adil dan beradab",
+            "Persatuan Indonesia",
+            "Ketuhanan Yang Maha Esa",
+            "Keadilan sosial bagi seluruh rakyat Indonesia"
+          ],
+          "correctIndex": 1,
+          "order": 1
+        },
+        {
+          "question": "Semboyan negara Indonesia pada pita Garuda Pancasila adalah?",
+          "options": [
+            "Tut Wuri Handayani",
+            "Jalesveva Jayamahe",
+            "Bhinneka Tunggal Ika",
+            "Merdeka atau Mati"
+          ],
+          "correctIndex": 2,
+          "order": 2
+        },
+        {
+          "question": "Berikut ini yang termasuk kewajiban warga negara adalah?",
+          "options": [
+            "Mendapat pendidikan",
+            "Membayar pajak",
+            "Memeluk agama",
+            "Memperoleh pekerjaan"
+          ],
+          "correctIndex": 1,
+          "order": 3
+        },
+        {
+          "question": "Bintang pada perisai Garuda Pancasila melambangkan sila ke?",
+          "options": [
+            "Pertama",
+            "Kedua",
+            "Ketiga",
+            "Kelima"
+          ],
+          "correctIndex": 0,
+          "order": 4
+        },
+        {
+          "question": "Lembaga yang membentuk undang-undang bersama Presiden adalah?",
+          "options": [
+            "Mahkamah Agung",
+            "Dewan Perwakilan Rakyat",
+            "Badan Pemeriksa Keuangan",
+            "Mahkamah Konstitusi"
+          ],
+          "correctIndex": 1,
+          "order": 5
+        }
+      ]
+    }
+  }
+}

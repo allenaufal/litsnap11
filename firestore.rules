@@ -1,0 +1,32 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Materi & kuis: hanya pengguna yang sudah login yang boleh membaca.
+    // Penulisan hanya lewat Firebase Console / Admin SDK (script seed), bukan dari aplikasi.
+    match /materi/{materiId} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+
+    match /quiz/{kategori} {
+      allow read: if request.auth != null;
+      allow write: if false;
+
+      match /questions/{questionId} {
+        allow read: if request.auth != null;
+        allow write: if false;
+      }
+    }
+
+    // Disiapkan untuk fitur Profil / Riwayat Belajar: tiap pengguna hanya akses datanya sendiri.
+    match /users/{uid} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+
+      match /{document=**} {
+        allow read, write: if request.auth != null && request.auth.uid == uid;
+      }
+    }
+  }
+}

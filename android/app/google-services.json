@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "332326303298",
+    "project_id": "litsnap-eef54",
+    "storage_bucket": "litsnap-eef54.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:332326303298:android:a2f7e717a917c1462a5fdb",
+        "android_client_info": {
+          "package_name": "com.example.litsnap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPXEXQEkpymO8DkMO2Agh1e7FBNUg2hzU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:332326303298:android:d636e1aeb0af01252a5fdb",
+        "android_client_info": {
+          "package_name": "com.example.projekpmobile2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPXEXQEkpymO8DkMO2Agh1e7FBNUg2hzU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

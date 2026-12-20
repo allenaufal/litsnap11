@@ -1,0 +1,12 @@
+{
+  "name": "litsnap-seed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mengisi data awal (materi & kuis) LitSnap ke Cloud Firestore",
+  "scripts": {
+    "seed": "node seed.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.0.0"
+  }
+}
