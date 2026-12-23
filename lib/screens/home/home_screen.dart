@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:litsnap/screens/ai/tanya_ai_screen.dart';
 import 'package:litsnap/screens/materi/materi_list_screen.dart';
 import 'package:litsnap/screens/profile/profil_screen.dart';
 import 'package:litsnap/screens/quiz/quiz_list_screen.dart';
@@ -69,6 +70,12 @@ class HomeScreen extends StatelessWidget {
                   Navigator.push(
                     context,
                     MaterialPageRoute(builder: (_) => const QuizListScreen()),
+                  );
+                }),
+                _menuCard(context, Icons.auto_awesome, "Tanya AI", () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(builder: (_) => const TanyaAiScreen()),
                   );
                 }),
               ],
@@ -191,6 +198,7 @@ class HomeScreen extends StatelessWidget {
               const SizedBox(height: 8),
               Text(
                 label,
+                textAlign: TextAlign.center,
                 style: GoogleFonts.montserrat(
                   fontSize: 13,
                   fontWeight: FontWeight.w500,

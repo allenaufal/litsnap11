@@ -2,12 +2,15 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import '../../models/jawaban_kuis.dart';
+import 'pembahasan_screen.dart';
 
 class QuizResultScreen extends StatefulWidget {
   final int score;
   final int total;
   final String quizTitle;
   final String quizId;
+  final List<JawabanKuis> jawaban;
 
   const QuizResultScreen({
     super.key,
@@ -15,6 +18,7 @@ class QuizResultScreen extends StatefulWidget {
     required this.total,
     required this.quizTitle,
     this.quizId = '',
+    this.jawaban = const [],
   });
 
   @override
@@ -70,7 +74,7 @@ class _QuizResultScreenState extends State<QuizResultScreen> {
         ),
       ),
       body: Center(
-        child: Padding(
+        child: SingleChildScrollView(
           padding: const EdgeInsets.all(25),
           child: Column(
             mainAxisSize: MainAxisSize.min,
@@ -124,6 +128,22 @@ class _QuizResultScreenState extends State<QuizResultScreen> {
               ),
 
               const SizedBox(height: 40),
+
+              if (widget.jawaban.isNotEmpty) ...[
+                OutlinedButton.icon(
+                  onPressed:
+                      () => Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder:
+                              (_) => PembahasanScreen(jawaban: widget.jawaban),
+                        ),
+                      ),
+                  icon: const Icon(Icons.auto_awesome),
+                  label: const Text('Lihat Pembahasan'),
+                ),
+                const SizedBox(height: 16),
+              ],
 
               ElevatedButton(
                 onPressed: () => Navigator.pop(context),

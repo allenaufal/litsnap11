@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import '../ai/tanya_ai_screen.dart';
 
 class MateriDetailScreen extends StatelessWidget {
   final String title;
@@ -12,6 +13,20 @@ class MateriDetailScreen extends StatelessWidget {
     required this.desc,
     required this.isi,
   });
+
+  void _bukaAi(BuildContext context, {String? awal}) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder:
+            (_) => TanyaAiScreen(
+              judulMateri: title,
+              isiMateri: isi,
+              pertanyaanAwal: awal,
+            ),
+      ),
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -32,6 +47,30 @@ class MateriDetailScreen extends StatelessWidget {
         iconTheme: const IconThemeData(color: Color(0xFF4A90E2)),
       ),
 
+      floatingActionButtonLocation: FloatingActionButtonLocation.centerFloat,
+      floatingActionButton:
+          isi.isEmpty
+              ? null
+              : Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  FloatingActionButton.extended(
+                    heroTag: 'rangkum',
+                    onPressed:
+                        () => _bukaAi(context, awal: 'Rangkum materi ini'),
+                    icon: const Icon(Icons.summarize),
+                    label: const Text('Rangkum'),
+                  ),
+                  const SizedBox(width: 12),
+                  FloatingActionButton.extended(
+                    heroTag: 'tanya',
+                    onPressed: () => _bukaAi(context),
+                    icon: const Icon(Icons.auto_awesome),
+                    label: const Text('Tanya AI'),
+                  ),
+                ],
+              ),
+
       body: Padding(
         padding: const EdgeInsets.all(20),
         child: Container(
@@ -48,6 +87,8 @@ class MateriDetailScreen extends StatelessWidget {
             ],
           ),
           child: SingleChildScrollView(
+            // Ruang agar tombol AI tidak menutupi isi.
+            padding: const EdgeInsets.only(bottom: 80),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [

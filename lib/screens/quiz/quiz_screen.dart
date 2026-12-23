@@ -1,6 +1,7 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import '../../models/jawaban_kuis.dart';
 import 'quiz_result_screen.dart';
 
 /// Satu soal (dipakai hanya di file ini).
@@ -29,6 +30,7 @@ class QuizScreen extends StatefulWidget {
 class _QuizScreenState extends State<QuizScreen> {
   int currentQuestion = 0;
   int score = 0;
+  final List<JawabanKuis> jawaban = [];
 
   List<_Soal> questions = [];
   bool loading = true;
@@ -88,6 +90,16 @@ class _QuizScreenState extends State<QuizScreen> {
   }
 
   void selectAnswer(int selected) {
+    final soal = questions[currentQuestion];
+    jawaban.add(
+      JawabanKuis(
+        soal: soal.question,
+        pilihan: soal.options,
+        kunci: soal.correctIndex,
+        dipilih: selected,
+      ),
+    );
+
     if (selected == questions[currentQuestion].correctIndex) {
       score++;
     }
@@ -106,6 +118,7 @@ class _QuizScreenState extends State<QuizScreen> {
                 total: questions.length,
                 quizTitle: widget.quizTitle,
                 quizId: widget.quizId,
+                jawaban: jawaban,
               ),
         ),
       );
